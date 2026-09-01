@@ -1,0 +1,6 @@
+interface:
+  display_name: "Baml Fork"
+  short_description: "Repo-specific patterns and workflows for baml_fork"
+  default_prompt: "Use the baml_fork repo skill to follow existing architecture, testing, and workflow conventions."
+policy:
+  allow_implicit_invocation: true
